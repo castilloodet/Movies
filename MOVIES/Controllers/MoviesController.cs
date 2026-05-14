@@ -14,6 +14,7 @@ namespace MOVIES.Controllers
     {
         private readonly MOVIESContext _context;
 
+
         public MoviesController(MOVIESContext context)
         {
             _context = context;

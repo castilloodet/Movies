@@ -12,6 +12,7 @@ namespace MOVIES.Data
         public MOVIESContext (DbContextOptions<MOVIESContext> options)
             : base(options)
         {
+
         }
 
         public DbSet<MOVIES.Models.Movie> Movie { get; set; } = default!;

@@ -13,6 +13,7 @@ namespace MOVIES.Migrations
     [DbContext(typeof(MOVIESContext))]
     partial class MOVIESContextModelSnapshot : ModelSnapshot
     {
+
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
