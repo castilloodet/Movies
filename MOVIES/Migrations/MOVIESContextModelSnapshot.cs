@@ -8,6 +8,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
+
 namespace MOVIES.Migrations
 {
     [DbContext(typeof(MOVIESContext))]
